@@ -1,0 +1,34 @@
+* {
+    box-sizing: border-box;
+}
+
+.block {
+    border: 1px dashed gray;
+}
+
+.rel-pos {
+    background-color: greenyellow;
+    position: relative;
+    left: 155px;
+    top: 15px;
+}
+
+.abs-pos {
+    background-color: rosybrown;
+    position: absolute;
+    top: 55px;
+    left: 55px;
+}
+
+.fixed-pos {
+    background-color: blueviolet;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.sticky-pos {
+    background-color: violet;
+    position: sticky;
+    top: 50px;
+}

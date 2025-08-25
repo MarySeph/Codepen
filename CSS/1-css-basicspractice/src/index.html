@@ -1,0 +1,149 @@
+<h1>Basic CSS</h1>
+<h2>Syntax and Selectors</h2>
+<ul>
+    <li>CSS Anatomy</li>
+    <ul>
+        <li>CSS ruleset</li>
+        <ul>
+            <li><code>(selector) { <br> (property): (value) <br>
+                    }</code></li>
+        </ul>
+        <ul>
+
+        </ul>
+        <li>CSS inline</li>
+        <ul>
+            <li><code>(selector) style="(property): (value)"</code></li>
+        </ul>
+    </ul>
+
+    <li>Linking style sheet (.css) to HTML file</li>
+    <ul>
+        <li>add within <code>head</code> element</li>
+        <ul>
+            <li><code>link href="/" rel="stylesheet"</code></li>
+        </ul>
+    </ul>
+    <li>Universal selector (*)</li>
+    <ul>
+        <li>targets ALL elements</li>
+    </ul>
+    <li>CSS Classes</li>
+    <ul>
+        <li>can be used on multiple elements</li>
+        <li>HMTL: <code>class="(class-name)" at any opening tag</code></li>
+        <ul>
+            <li>add multiple classes to an elem. by separating each name with a space.</li>
+        </ul>
+        <li>CSS: <code> .(class-name) {<br> (ruleset) <br>}</code></li>
+    </ul>
+    <li>ID</li>
+    <ul>
+        <li>unique to each element</li>
+        <li>HTML: <code>id="(id-name)"</code></li>
+        <li>CSS: <code>#(id-name)</code></li>
+    </ul>
+    <li>Styling with attribute selector</li>
+    <ul>
+        <li>targets HTML elements with existing attributes (ex. href, src, etc) without relying on new classes or IDs</li>
+        <li>Basic CSS: <code>(element)[(attribute)]{ <br> (ruleset) <br> }</code></li>
+        <ul>
+            <li>ex. <code>[href]{ <br> color: magenta <br> }</code></li>
+        </ul>
+        <li>Granular CSS: <code>(element)[(attribute)*="(value)"]{ <br> (ruleset) <br> }</code></li>
+        <ul>
+            <li>HTML: <code>img src="this-is-an-image.png"</code></li>
+            <li>CSS: <code>img[src*="image"]{<br> height: 100px; <br>}</code></li>
+        </ul>
+    </ul>
+    <li>Pseudo-classes</li>
+    <ul>
+        <li>affect HTML element after user interaction</li>
+        <li>ex. previously visited links</li>
+        <li>can be affected by any <code>(selector): (pseudo-class) </code></li>
+        <ul>
+            <li>ex. applies magenta to link when hovered with a mouse <br> <code>a:hover {<br> color: magenta; <br> }</code><br> </li>
+        </ul>
+    </ul>
+    <li>Specificity</li>
+    <ul>
+        <li>Order in which CSS styles are applied</li>
+        <li>general -> specific (eg. tag elements (type), attributes (child, ID))</li>
+    </ul>
+    <li>Chaining</li>
+    <ul>
+        <li>selector combines an element and class</li>
+        <ul>
+            <li>ex. <code>element.class-name{<br> }</code></li>
+        </ul>
+    </ul>
+    <li>Descendant Combinator</li>
+    <ul>
+        <li>targets child elements</li>
+        <li>ex. <code>.class-name(from/or parent elem.) element(child){<br>}</code></li>
+    </ul>
+    <li>Multiple Selectors</li>
+    <ul>
+        <li>reduces redundancy and repeated in declarations</li>
+        <li>separate selectors w/a come to apply the same style</li>
+        <li>ex. <code>p, h4 {<br> color: midnightblue; <br>}</code></li>
+    </ul>
+</ul>
+
+<h2>Visual Rules</h2>
+<ul>
+    <li><code>font-family</code></li>
+    <ul>
+        <li>changes typeface</li>
+        <ul>
+            <li>specified font must be installed in the user's computer or downloaded with the webiste</li>
+        </ul>
+        <li>Web Safe Fonts: fonts supports by all browsers</li>
+        <li>ex. <code>font-family: "Arial, Tahoma";</code></li>
+    </ul>
+    <li>font-size</li>
+    <ul>
+        <li>ex. <code>font-size: (size; px, rem, etc);</code></li>
+    </ul>
+    <li><code>font-weight</code></li>
+    <ul>
+        <li>specifies the boldness or thiness of a text</li>
+        <li><code>font-weight: normal; </code></li>
+    </ul>
+    <li><code>text-align</code></li>
+    <ul>
+        <li>sets alignment relative to its parent element</li>
+        <ul>
+            <li>left, center, right, justify(not recommended)</li>
+            <li>ex. <code>text-align: center;</code></li>
+        </ul>
+    </ul>
+    <li><code>color</code></li>
+    <ul>
+        <li>foreground <code>color: (value)</code></li>
+        <li>background <code>background-color: (value) </code></li>
+    </ul>
+    <li><code>opacity</code></li>
+    <ul>
+        <li>measured from 0 (0%; invisible) to 1(100%; fully visible)</li>
+        <li>can be used for an overlay effect</li>
+        <ul>
+            <li>ex. <code>opacity: 0.5;</code></li>
+        </ul>
+    </ul>
+    <li><code>background-image</code></li>
+    <ul>
+        <li>ex. <code>background-image: url("/")</code></li>
+        <ul>
+            <li>relative file path in project or external site</li>
+        </ul>
+    </ul>
+    <li><code>!important</code></li>
+    <ul>
+        <li>applied to specific declarations</li>
+        <li>ex. <code>p {<br> color: blue; !important <br>}</code></li>
+        <li>overrides all other style</li>
+        <li>almost never used</li>
+        <li>useful when working with multiple stylesheets or CSS frameworks</li>
+    </ul>
+</ul>

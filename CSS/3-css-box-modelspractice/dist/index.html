@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>(3) CSS Box Models - Practice</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<h1>CSS Box Models</h1>
+<figure><img src="https://content.codecademy.com/courses/updated_images/htmlcssdiagram_contentbox_Updated_1.svg" alt="box-sizing: content-box model" height="400px">
+    <figcaption><em>Source: Codeacademy</em></figcaption>
+</figure>
+
+<h2><code>box-sizing: border box</code></h2>
+<figure><img src="https://static-assets.codecademy.com/Courses/Learn-CSS/Border-Box/htmlcss1-diagram__borderbox.svg" alt="box-sizing: border-box model" height="400px">
+    <figcaption><em>Source: Codeacademy</em></figcaption>
+</figure>
+<ul>
+    <li>avoids the dimensional issues of <code>content-box</code> value</li>
+    <li>height and width of box are FIXED</li>
+    <ul>
+        <li>thickness and padding are included in box size</li>
+    </ul>
+    <li>eg. <code>* {<br> box-sizing: border-box; <br>}</code></li>
+</ul>
+
+<h2>Browser Dev Tools</h2>
+<ul>
+    <li>useful for inspecting front-end of others' work</li>
+
+    <li>Instructions:</li>
+    <ul>
+        <li>Windows: Ctrl + Shift + i</li>
+        <li>Right click on browser page and select "Inspect"</li>
+    </ul>
+    <li>"Elements" Tab</li>
+    <ul>
+        <li>shows all elements in current webpage</li>
+    </ul>
+    <li>"Computed" tab</li>
+    <ul>
+        <li>shows box model of selected element</li>
+        <ul>
+            <li>hover over each property will highlight in browser</li>
+        </ul>
+        <li>Instructions: Modify dimensions</li>
+        <ul>
+            <li>select a dimension and change value, press 'enter' to see changes</li>
+            <li>select a dimension, increase or decrease with arrow keys</li>
+            <ul>
+                <li>displays changes live on brower</li>
+            </ul>
+        </ul>
+    </ul>
+</ul>
+<!-- partial -->
+  
+</body>
+</html>

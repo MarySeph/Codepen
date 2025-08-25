@@ -1,0 +1,65 @@
+<h1>HTML Practice</h1>
+<h2>anchor tag <code>(a)</code></h2>
+<ul>
+  <li>add <code>target="_blank"</code> attribute to open a link in new tab.</li>
+    <ul>
+      <li>ex. <code>a href="/" target="_blank"</code></li>
+    </ul>
+   <li>requires closing tag</li>
+</ul>
+
+<h2>image tag (img)</h2>
+  <ul>
+    <li>ALWAYS add <code>alt=""</code> attribute.</li>
+    <ul>
+      <li>add descriptive text for  context images.</li>
+       <li>leave empty for decorative images.</li>
+    </ul>
+  </ul>
+<h2>video tag (video)</h2>
+<ul>
+  <li>Required Attributes:</li>
+  <ul>
+    <li><code>width=""</code></li>
+    <li><code>height=""</code></li>
+    <li><code>controls</code></li>
+  </ul>
+  <li>ex. <code>img width="300px" height="500px" controls</code></li>
+  <li>requires closing tag</li>
+</ul>
+
+<h2>div tag (div)</h2>
+<ul>
+  <li>Optional attributes:</li>
+  <ul>
+    <li><code>id="id-name"</code></li>
+    <ul>
+      <li>use <code>id="#(id-name)"</code> to link to div</li>
+      <ul>
+        <li>ex.table to contents: <a href="#div-1">link to div-1</a> </li>
+        <div id="div-1">div 1</div> 
+      </ul>
+    </ul>
+  </ul>
+      <li>requires closing tag</li>
+</ul>
+
+<h2>table tag (table)</h2>
+<ul>
+  <li>like a mini HTML doc (require opening and closing tags)</li>
+    <ul>
+      <li>header: <code>thead tag</code> </li>
+      <li>footer: <code>tfoot tag</code></li>
+      <li>body: <code>tbody tag</code></li>
+    </ul>
+  <li>to add a new row use <code>tr</code> </li>
+    <li>to add a heading <code>th</code></li>
+    <ul>
+      <li>heading elements can be nested inside</li>
+      <li>use <code>scope="(col/row)" </code> attribute to set heading for row or columns respectively</li>
+    </ul>
+  <li>add data <code>td</code></li>
+  <ul>
+    <li>to extend data across rows or columns use <code>rowspan="(#-of-cells-to-extend)"</code> and  <code>colspan="(#-of-cells-to-extend)"</code> attributes respectively</li>
+  </ul>
+</ul>

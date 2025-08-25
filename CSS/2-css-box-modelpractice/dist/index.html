@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>(2) CSS Box Model - Practice</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<h1>The Box Model</h1>
+<ul>
+    <li>CSS layout mechanism</li>
+    <li>Renders content by box-shaped elements</li>
+    <figure><img src="https://content.codecademy.com/courses/updated_images/diagram-boxmodel_Updated_1-01.svg" alt="Box Model" height="300px"></figure>
+    <figcaption><em>Source: Codeacademy.com</em></figcaption>
+    <ul>
+        <li>width and height (of content)</li>
+        <li>padding: space between content and border</li>
+        <li>border: thickness and style of border around padding and content</li>
+        <li>margin: space between border and the outide of element's edge</li>
+    </ul>
+</ul>
+<ol>
+    <li><code>width</code> and <code>height</code></li>
+    <ul>
+        <li>modifies box content's dimensions</li>
+        <li>requires absolute or relative size type (eg. px, rem, etc)</li>
+        <li>ex. <code>width: 500px <br>height: 500px</code></li>
+    </ul>
+    <li><code>border</code></li>
+    <ul>
+        <li>frame</li>
+        <li>properties: width (thickness; size), style (design), color(prebuilt keywords or code)</li>
+        <ul>
+            <li>border styles: none, hidden, dotted, dashed, solid, double, groove, ridge, inset, outset</li>
+        </ul>
+        <li>Default: <code>mediun none, (color; current element's color)</code></li>
+        <li>ex. <code>border: 2px dashed, blue </code></li>
+        <li><code>border-radius</code></li>
+        <ul>
+            <li>modifies corners of an element's box</li>
+            <ul>
+                <li>curvature of a circle with a radius of that size</li>
+                <li>to create a perfect circle, first create an element with the same height and width, then set this property's value to <code>50%</code></li>
+            </ul>
+            <li>ex. <code>border-radius: 2px </code></li>
+        </ul>
+
+    </ul>
+    <li><code>padding</code></li>
+    <ul>
+        <li>space between contents and borders</li>
+        <li>often used to expand background color, making the content look less cramped</li>
+        <li>related properties</li>
+        <ul>
+            <li><code>padding-top</code></li>
+            <li><code>padding-right</code></li>
+            <li><code>padding-bottom</code></li>
+            <li><code>padding-left</code></li>
+        </ul>
+        <li>Shorthand: you can set all four sides with the same declaration</li>
+        <ul>
+            <li>2 values: sets top & bottom, left & right</li>
+            <ul>
+                <li>ex. <code>padding: 5px 10px</code></li>
+            </ul>
+            <li>3 values: sets top, right & left, bottom</li>
+            <ul>
+                <li>ex. <code>padding: 5px 10px 15px</code> </li>
+            </ul>
+            <li>4 values: sets all sides clockwise; top, right, bottom, left</li>
+            <ul>
+                <li>ex.<code>padding: 5px 10px 15px 20px</code> </li>
+            </ul>
+        </ul>
+    </ul>
+    <li><code>margin</code></li>
+    <ul>
+        <li>space directly outside the box (border + padding + content)</li>
+        <li>specific properties:</li>
+        <ul>
+            <li><code>margin-top</code></li>
+            <li><code>margin-right</code></li>
+            <li><code>margin-bottom</code></li>
+            <li><code>margin-left</code></li>
+        </ul>
+        <li>Shorthand: you can set all four sides with the same declaration</li>
+        <ul>
+            <li>2 values: sets top & bottom, left & right</li>
+            <ul>
+                <li>ex. <code>padding: 5px 10px</code></li>
+            </ul>
+            <li>3 values: sets top, right & left, bottom</li>
+            <ul>
+                <li>ex. <code>padding: 5px 10px 15px</code> </li>
+            </ul>
+            <li>4 values: sets all sides clockwise; top, right, bottom, left</li>
+            <ul>
+                <li>ex.<code>padding: 5px 10px 15px 20px</code> </li>
+            </ul>
+        </ul>
+        <li>Centering</li>
+        <ul>
+            <li>ex. <code>(selector){<br> width: (less than screen size); <br> margin: 0 auto; <br>}</code></li>
+        </ul>
+        <li>Margin Collapse</li>
+        <ul>
+            <li>vertical margins ONLY (don't add up)</li>
+            <ul>
+                <li>largest value sets distance between them</li>
+            </ul>
+            <li>horizontant margins (add up)</li>
+            <ul>
+                <li>total margin value is the sum of distance on 1 elem. + the other</li>
+                <figure>
+                    <img src="https://content.codecademy.com/courses/updated_images/diagram-verticalmargins_Updated_1-01.svg" alt="Margin Collapse" height="300px">
+                    <figcaption><em>Source: Codeacademy</em></figcaption>
+                </figure>
+            </ul>
+        </ul>
+    </ul>
+</ol>
+<ul>
+    <li><code>min.</code> and <code>max.</code> <code>height</code> & <code>width</code></li>
+    <ul>
+        <li>limits an element's box size due to the variety of screen sizes that can affect it</li>
+        <li><code>min-width</code>
+        <li><code>min-height</code>
+        <li><code>max-width</code>
+        <li><code>max-height</code>
+        </li>
+    </ul>
+    <li><code>overflow</code></li>
+    <ul>
+        <li>controls what happens to content that's larget than its parent's box</li>
+        <li>Values:</li>
+        <ul>
+            <li><code>hidden: content that overflows is hidden from view</code>
+            <li><code>scroll: adds a scrollbar to element's box for content to be views</code>
+            <li><code>visible: default; overflow content displays outside parent elem.</code>
+            </li>
+        </ul>
+        <li>set on parent elem. to dictate children elem.'s behavior</li>
+        <li>additional properties: <code>overflow-x</code>, <code>overflow-y</code></li>
+    </ul>
+    <li>Resetting defaults</li>
+    <ul>
+        <li>default stylesheet or user agent stylesheet</li>
+        <li>ex. <code>* {<br> margin: 0; <br> padding: 0; <br>}</code></li>
+        <ul>
+            <li>resets all padding and margins in ALL HTML elements to 0</li>
+        </ul>
+    </ul>
+    <li>Visibility</li>
+    <ul>
+        <li>values:</li>
+        <ul>
+            <li><code>hidden:</code> hides elem.; leaves empty space; can be seen in browser source code; contrast with <code>display: none</code> property</li>
+        </ul>
+        <li><code>visible</code></li>
+        <li><code>collapse</code></li>
+    </ul>
+</ul>
+<!-- partial -->
+  
+</body>
+</html>

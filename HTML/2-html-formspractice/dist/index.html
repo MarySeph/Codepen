@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>(2) HTML Forms - Practice</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<h1>HTML Forms</h1>
+<h2>form tag</h2>
+<ul>
+    <li><code>action</code> attribute</li>
+    <ul>
+        <li>where info is sent</li>
+    </ul>
+    <li><code>method</code> attribute</li>
+    <ul>
+        <li>HTTP verb included in HTTP request</li>
+        <li>Naming convention: ALWAYS write HTTP verbs in CAPS </li>
+    </ul>
+    <li>Can contain child elments such as headers and paragraphs.</li>
+    <li>requires opening and closing tags</li>
+</ul>
+
+<h3>input element</h3>
+<ul>
+    <li>no closing tag</li>
+    <li><code>type="(val)"</code> attribute</li>
+    <ul>
+        <li>kind of data input accepts</li>
+        <ul>
+            <li>default value: <code>text</code> (creates a text field users can type into)</li>
+            <ul>
+                <li><label for="text-field">ex. text field</label>
+                    <input id="text-field" type="text" name="text-field" value="insert text">
+                </li>
+            </ul>
+        </ul>
+    </ul>
+    <li><code>name="(val)"</code> attribute</li>
+    <ul>
+        <li> field description</li>
+    </ul>
+    <li><code>value="(val)"</code> attribute</li>
+    <ul>
+        <li>user-input content sent to form</li>
+    </ul>
+</ul>
+
+<h3>label element</h3>
+<ul>
+    <li>requires opening and closing tags</li>
+    <li>explains <code>input</code> element with text between tags</li>
+    <ul>
+        <li><code>input</code> elem. requires <code>id="(val)"</code> attribute</li>
+    </ul>
+    <li><code>for="(val)"</code>attribute is the same as <code>id=""</code> attribute used for <code>input</code> element</li>
+</ul>
+
+<h3>List of values for <code>type</code> attribute</h3>
+<ul>
+    <li><code>input type="password"</code></li>
+    <li><label for="">ex. password</label>
+        <input id="password" type="password" name="password" value="password">
+    </li>
+    <ul>
+        <li>censors sensitive info</li>
+    </ul>
+    <li><code>input type="number"</code></li>
+    <ul>
+        <li>field to add a #</li>
+        <li>(opt.) <code>step="(val)"</code> attribute</li>
+        <ul>
+            <li>creates arrows at input to increase/decrease by a step attribute val.</li>
+        </ul>
+        <li><label for="number">ex. number (step=1)</label>
+            <input id="number" name="number" type="number" value="0" step="1">
+        </li>
+    </ul>
+    <li><code>input type="range"</code>
+        <ul>
+            <li>creates a slider</li>
+            <li>requires <code>min="(val)"</code> and <code>max="(val)"</code>attributes</li>
+            <li><label for="slider">ex. (min=0 max=10 step=1)</label>
+                <input id="slider" name="range" type="range" min="0" max="10" step="1">
+            </li>
+        </ul>
+    </li>
+
+    <li><code>input type="checkbox"</code></li>
+    <ul>
+        <li>allows for multi-select from a range of options per <code>input</code> elem.</li>
+        <li><code>value="(val)"</code> attribute is predetermined and same as <code>label</code> elem.</li>
+        <li><code>name="(val)"</code> attribute is the same for all <code>input</code> elements</li>
+        <li><code>id="(val)"</code> attribute for each <code>input</code> elem. is <em>unique</em>.</li>
+        <li><label for="checkbox" value="one">ex. checkbox</label>
+            <input id="checkbox" name="checkbox" type="checkbox" value="one">
+        </li>
+    </ul>
+    <li><code>input type="radio"</code></li>
+    <ul>
+        <li>allows for a single selection from a range of options</li>
+        <li>requires <code>label</code> elem. to represent the button's value</li>
+        <li>buttons can be grouped together with the same <code>name="(val)"</code> attribute</li>
+        <li><label for="radio" value="one">ex. radio</label>
+            <input id="radio" type="radio" name="radio" value="one">
+        </li>
+    </ul>
+    <li><code>input type="submit"</code></li>
+    <ul>
+        <li>creates a submit button</li>
+        <li><code>value="(val)"</code> attribute can be used to change the default text "Submit"</li>
+        <li><label for="submit-button">ex. submit button</label>
+            <input type="submit" value="done!">
+        </li>
+    </ul>
+</ul>
+
+<h3>select tag</h3>
+<ul>
+    <li>creates dropdown list allowing a single option to select from</li>
+    <li>requires <code>option</code> child elem(s). with closing tag</li>
+    <ul>
+        <li>uses descriptive <code>value="(val)"</code> attribute</li>
+    </ul>
+    <li>uses <code>id="(val)"</code> and <code>name="(val)"</code> attributes</li>
+</ul>
+
+<h3><code>datalist</code> tag</h3>
+<ul>
+    <li>requires opening and closing tags</li>
+    <li>used after <code>input type="text"</code> attribute</li>
+    <ul>
+        <li>createes a text field with a range of choices</li>
+        <li><code>input type="text"</code> requires <code>list="(val)"</code> attribute that links to <code>datalist id="(val)"</code> attribute</li>
+    </ul>
+    <li>requires <code>option="(val)"</code> elem. and attribute (with closing tag)</li>
+    <li><label for="datalist">ex. datalist</label>
+        <input type="text" list="datalist">
+        <datalist id="datalist">
+            <option value="one"></option>
+            <option value="two"></option>
+            <option value="three"></option>
+        </datalist>
+    </li>
+</ul>
+
+<h3><code>text area</code> tag</h3>
+<ul>
+    <li>requires opening and closing tags</li>
+    <li>created a bigger text field for user-generated content</li>
+    <li>requires <code>id="(val)"</code> and <code>name="(val)"</code> attributes</li>
+    <li>define # of rows and columns with <code>rows="(val)"</code> and <code>cols="(val)"</code> respectively to set the text field's size</li>
+    <li>prefilled text can be added between tags</li>
+    <li><label for="textarea">ex. text area (cols=30 rows=10)</label>
+        <textarea name="textarea" id="textarea" cols="30" rows="10">example text</textarea>
+    </li>
+</ul>
+
+<h2>Form Validation</h2>
+<h3><code>input required</code> attribute</h3>
+<ul>
+    <li>requires user-generated content before submission</li>
+</ul>
+
+<h3><code>input min="(val)"</code> and/or <code>max="(val)"</code> attribute</h3>
+<ul>
+    <li>sets data range of user-generated content</li>
+</ul>
+
+<h3><code>input min length="(val)"</code> and/or <code>maxlength="(val)"</code> </h3>
+<ul>
+    <li>sets min. and max. length of characters in a field</li>
+</ul>
+
+<h3><code>input pattern=""</code> attribute</h3>
+<ul>
+    <li>sets a regular expression (regex) ; character sequence; must match before submitting form</li>
+    <ul>
+        <li>regex has its own documentation</li>
+    </ul>
+</ul>
+<!-- partial -->
+  
+</body>
+</html>

@@ -1,0 +1,84 @@
+<h1>Semantic HTML</h1>
+<ul>
+    <li>related to meaning: provide info. about content between tags</li>
+    <li><code>div</code> and <code>span</code> aren't semantic elem. (no context)</li>
+</ul>
+
+<h2><code>header</code> element</h2>
+<ul>
+    <li>contains nav links or introductory content with headers</li>
+    <li>different from <code>head</code> which isn't visible in the webpage</li>
+</ul>
+
+<h2><code>nav</code> element</h2>
+<ul>
+    <li>usually a child elem. under <code>header</code> but can be on its own</li>
+    <li>holds actual nav links under an <code>ul</code> elem.</li>
+</ul>
+
+<h2><code>main</code> element</h2>
+<ul>
+    <li>encapsulates the a webpage's dominant content</li>
+    <li>used separate from <code>nav</code> and <code>footer</code> but inside <code>body</code></li>
+</ul>
+
+<h2><code>footer</code> element</h2>
+<ul>
+    <li>holds contact info, copyright info, terms of use, sitemap, ref to top page links, etc</li>
+    <li>separate from <code>main</code> but inside <code>body</code></li>
+    <li>usually placed at the bottom of the page</li>
+</ul>
+
+<h2><code>section</code> element</h2>
+<ul>
+    <li>defines areas in a page with the same theme</li>
+    <li>can be parent of child of <code>article</code></li>
+</ul>
+
+<h2><code>article</code> element</h2>
+<ul>
+    <li>holds content independent from the rest of the page</li>
+    <li>ex. blogs, comments, articles, etc</li>
+    <li>can be parent or child of <code>section</code></li>
+</ul>
+
+<h2><code>aside</code> element</h2>
+<ul>
+    <li>marks additional but optional info to main content</li>
+    <li>can be used with <code>section</code> and <code>article</code> elem.</li>
+    <li>ex. bibliographies, endnotes, comments, pull quotes, editorial sidebard, additional info</li>
+</ul>
+
+<h2><code>figure</code> element</h2>
+<ul>
+    <li>encapsulates media referenced in the main content</li>
+    <li>use optional <code>figcaption</code> child elem. to add media caption</li>
+    <ul>
+        <li>differs from <code>alt="(val)"</code> attribute because its displayed right under the media</li>
+    </ul>
+</ul>
+
+<h2><code>audio</code> element</h2>
+<ul>
+    <li>requires <code>source src="/" type="(val)"</code> elem. and attributes to specify link and file type</li>
+    <li><code>autoplay controls</code> attribute causes autoplay</li>
+</ul>
+
+<h2><code>video</code> element</h2>
+<ul>
+    <li>required attributes:</li>
+    <ul>
+        <li><code>controls</code>: play/pause, vol. control, and full screen</li>
+        <li><code>autoplay</code>: video plays as webpage loads</li>
+        <li><code>loop</code></li>
+    </ul>
+    <li>text inside tag display when video cannot be displayed</li>
+    <li><code>src="/"</code> attribute for link</li>
+
+</ul>
+
+<h2><code>embed</code> element (deprecated)</h2>
+<ul>
+    <li>embed any external media to site</li>
+    <li>doesn't require closing tag</li>
+</ul>

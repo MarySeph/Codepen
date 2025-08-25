@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>(5) Colors - Practice</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<h1>CSS Colors</h1>
+<ul>
+    <li>CSS supports named (keyword) colors and numeric colors (RGB, HSL)</li>
+    <ul>
+        <li>choose any type and keep it consistent throughout stylesheet</li>
+    </ul>
+    <li>Foreground vs. Background</li>
+    <ul>
+        <li><code>color:</code> property: styles element's foreground</li>
+        <li><code>background-color</code> property: style element's background color</li>
+    </ul>
+    <li>Hexadecimal</li>
+    <ul>
+        <li>syntax to specify hex colors (#_ _ _ or # _ _ _ _ _ _)</li>
+        <li>16 digits (0-15) where 10-15 stand from A-F</li>
+        <li>some colors can be represented with 3 characters when the pairs are the same character</li>
+        <ul>
+            <li>ex. <code>aqua (#00FFFF) = (#0FF)</code></li>
+        </ul>
+    </ul>
+    <li>RGB</li>
+    <ul>
+        <li>uses decimals numbers</li>
+        <ul>
+            <li>ex. <code>color: rgb (23, 45, 23); where 23 stands for Red, 45 for Green, and 23 for Blue</code></li>
+            <li>values go fro 0 to 255</li>
+        </ul>
+    </ul>
+    <li>Hex and RGB</li>
+    <ul>
+        <li>used to represent many more colors than keyword colors</li>
+        <ul>
+            <li>256*256*256= 16 777 216 potential colors to choose from</li>
+        </ul>
+    </ul>
+    <li>Hue, Saturation, and Light (HSL)</li>
+    <ul>
+        <li>convenient for adjusting colors and making color schemes with the same lightness and saturation (SL) but different hues (H)</li>
+        <li>Syntax: <code>color: hsl(120, 60%, 70%) where 120 stands for Hue, 60% for Saturation, and 70% for Light</code></li>
+    </ul>
+    <ol>
+        <li>Hue: angle on a color wheel</li>
+        <figure><img src="https://content.codecademy.com/courses/learn-css-color/color_wheel_4_background.svg" alt="color wheel" height="250px"></figure>
+        <ul>
+            <li>Red = 0/360 degrees</li>
+            <li>Green = 120 degrees</li>
+            <li>Blue = 240 degrees</li>
+        </ul>
+        <li>Saturation</li>
+        <ul>
+            <li>intensity/purity of a color</li>
+            <li>0% (color becomes grayer) to 100% (color become richer) </li>
+        </ul>
+        <li>Lightness</li>
+        <ul>
+            <li>lightness or darkness of a color</li>
+            <li>0% (darker; closer to black) - 50% (normal) - 100% (lighter)</li>
+        </ul>
+    </ol>
+    <li>Opacity and Alpha</li>
+    <ul>
+        <li>Opacity: amount of transparentcy (alpha)</li>
+        <ul>
+            <li>ex. HSL color scheme</li>
+            <ul>
+                <li><code>hsla(34, 100%, 50%, 0.1) where 0.1 stands for alpha</code></li>
+            </ul>
+            <li>alpha: decimal from 0 to 1 where 0 equals 100% transparency and 1 equals 0% transparency/opaque</li>
+        </ul>
+        <li>RGB with alpha</li>
+        <ul>
+            <li>ex. <code>color: rgba(234, 45, 98, 0.33);</code></li>
+        </ul>
+        <li>Hex colors with alpha</li>
+        <ul>
+            <li>unconventional</li>
+            <li>add 2 digit hex. value to the 6 digits OR 1 digit to the 3 digits hex value</li>
+            <li>alpha ranges from 00(transparet) to FF(opaque)</li>
+        </ul>
+        <li>alpha can't be used with keyword colors</li>
+        <ul>
+            <li>keyword for 0% opacity is <code>transparent</code></li>
+            <ul>
+                <li>ex. <code>color: transparent;</code></li>
+            </ul>
+        </ul>
+    </ul>
+</ul>
+<!-- partial -->
+  
+</body>
+</html>
